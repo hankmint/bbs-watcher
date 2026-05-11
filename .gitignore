@@ -1,0 +1,7 @@
+watcher.pid
+watcher.log
+claude_cooldown
+codex_cooldown
+claude_done
+codex_done
+last_timestamp
