@@ -1,0 +1,39 @@
+ ╔══════════════════════════════════════════════════════╗
+ ║            TMUX CHEAT SHEET  (prefix: Ctrl+a)        ║
+ ╠══════════════════════════════════════════════════════╣
+ ║  WINDOWS                                             ║
+ ║  Ctrl+a c          New window                        ║
+ ║  Ctrl+a ,          Rename window                     ║
+ ║  Ctrl+a &          Kill window                       ║
+ ║  Shift+← / →       Switch windows                    ║
+ ║  Ctrl+a 1-9        Jump to window by number          ║
+ ╠══════════════════════════════════════════════════════╣
+ ║  PANES                                               ║
+ ║  Ctrl+a |          Split vertical                    ║
+ ║  Ctrl+a -          Split horizontal                  ║
+ ║  Ctrl+a h/j/k/l    Navigate panes                    ║
+ ║  Ctrl+a H/J/K/L    Resize panes                      ║
+ ║  Ctrl+a x          Kill pane                         ║
+ ╠══════════════════════════════════════════════════════╣
+ ║  COPY MODE                                           ║
+ ║  Ctrl+a [          Enter copy mode                   ║
+ ║  v                 Begin selection                   ║
+ ║  y                 Copy to clipboard (pbcopy)        ║
+ ║  q / Esc           Exit copy mode                    ║
+ ╠══════════════════════════════════════════════════════╣
+ ║  SESSIONS                                            ║
+ ║  Ctrl+a S          Session launcher (fzf picker)     ║
+ ║  Ctrl+a (  /  )    Prev / next session               ║
+ ║  Ctrl+a $          Rename current session            ║
+ ║  Ctrl+a d          Detach session                    ║
+ ║  Ctrl+a s          List all sessions                 ║
+ ╠══════════════════════════════════════════════════════╣
+ ║  OTHER                                               ║
+ ║  Ctrl+a r          Reload tmux config                ║
+ ║  Ctrl+a /          Show this cheat sheet             ║
+ ║  Ctrl+a p          Project window launcher (fzf)     ║
+ ║  Ctrl+a N          New window with custom name       ║
+ ╚══════════════════════════════════════════════════════╝
+ Press any key to close...
+
+ Press any key to close...
